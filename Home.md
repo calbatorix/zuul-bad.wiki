@@ -12,7 +12,7 @@ Une équipe d'aventurier doivent retrouver un antidote volé par un savant fou �
 ## Commentaires (ce qui manque, reste à faire, ...)
 # Réponses aux exercices
 ## Exercice 7.5 (printLocationInfo)
-`
+```
 private void printLocationInfo()
 {
     System.out.println("You are in the "+ this.aCurrentRoom.getDescription());
@@ -22,5 +22,5 @@ private void printLocationInfo()
     if(this.aCurrentRoom.getExit("east") != null) System.out.print("east ");
     if(this.aCurrentRoom.getExit("west") != null) System.out.print("west");
 }
-`
+```
 # Mode d'emploi
